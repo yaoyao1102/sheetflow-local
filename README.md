@@ -70,7 +70,7 @@
 
 在 itch.io 购买 Pro 后如何领取许可证、离线激活步骤与常见问题，见 [购买与许可证交付](docs/购买与许可证交付.md)。
 
-版本功能与已知限制见 [CHANGELOG.md](CHANGELOG.md)。
+版本功能与已知限制见 [CHANGELOG.md](CHANGELOG.md)；v0.1.0 的测试、归档校验值与商品页验证摘要见 [发布验证记录](docs/发布验证记录-v0.1.0.md)。
 
 ## 免费与付费
 
