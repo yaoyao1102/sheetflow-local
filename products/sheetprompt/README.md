@@ -1,6 +1,6 @@
 # SheetPrompt Local
 
-**状态：v0.1.0（Core + CLI + WPF GUI），已打包并在 [GitHub Release v0.1.0](https://github.com/flyversyao/sheetflow-local/releases/tag/v0.1.0) 提供 Windows x64 便携包；itch.io 项目页尚未确认，未上架。**
+**状态：v0.1.0（Core + CLI + WPF GUI），已打包并在 [GitHub Release v0.1.0](https://github.com/yaoyao1102/sheetflow-local/releases/tag/v0.1.0) 提供 Windows x64 便携包；itch.io 项目页尚未确认，未上架。**
 
 用本地（或任意 OpenAI 兼容）模型批量处理 CSV/XLSX：按行渲染提示词模板，把结果写到新列。
 
