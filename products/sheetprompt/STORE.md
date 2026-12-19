@@ -1,7 +1,7 @@
-# SheetPrompt Local — itch.io 商品页文案（草稿，未发布）
+# SheetPrompt Local — itch.io 商品页文案（2026-12-19 已公开上架）
 
-> 状态：商品页文案；**定价已确认（2026-12-19）**：Lite 免费（每次 ≤50 行、并发 1），Pro $19 早鸟 → $29。
-> 待办：itch.io 账号下尚未确认/创建 `SheetPrompt Local` 项目页；上架与可见性仍需网页后台操作。
+> 状态：已上线 https://flyversyao.itch.io/sheetprompt-local （项目 id 5668739，页面署名 yaoyao1102）；**定价（2026-12-19 已确认并生效）**：Lite 免费（每次 ≤50 行、并发 1），Pro $19 早鸟 → $29。
+> itch 当前 Pricing 为 Paid，最低价与建议价均为 **$19.00**（早鸟），发行状态 Released；当前页面介绍为精简中文说明，下面保留完整的备用英文/中文文案供后续更新。
 
 ## 英文（itch.io 主文案）
 

@@ -10,7 +10,7 @@
 
 ## 本仓库的其他产品：SheetPrompt Local
 
-同一仓库的 [`products/sheetprompt/`](products/sheetprompt/README.md) 目录还包含 **SheetPrompt Local**：用任意 OpenAI 兼容端点（Ollama、LM Studio、vLLM 等）批量处理 CSV/XLSX 表格——按行渲染 `{{列名}}` 提示词模板，把分类、翻译、抽取或摘要结果写入新列。它使用独立的离线许可证（与 SheetFlow 不通用），Lite 免费每次最多 50 行、并发 1，Pro 为 $19 早鸟 → $29。Windows x64 便携包见同一 [Release v0.1.0](https://github.com/yaoyao1102/sheetflow-local/releases/tag/v0.1.0)；itch.io 项目页尚在准备中。
+同一仓库的 [`products/sheetprompt/`](products/sheetprompt/README.md) 目录还包含 **SheetPrompt Local**：用任意 OpenAI 兼容端点（Ollama、LM Studio、vLLM 等）批量处理 CSV/XLSX 表格——按行渲染 `{{列名}}` 提示词模板，把分类、翻译、抽取或摘要结果写入新列。它使用独立的离线许可证（与 SheetFlow 不通用），Lite 免费每次最多 50 行、并发 1，Pro 为 $19 早鸟 → $29。Windows x64 便携包见同一 [Release v0.1.0](https://github.com/yaoyao1102/sheetflow-local/releases/tag/v0.1.0)；itch.io 项目页已公开发布（[SheetPrompt Local](https://flyversyao.itch.io/sheetprompt-local)，早鸟 $19 起）。
 
 ## 适合谁
 
@@ -55,7 +55,8 @@
 | 渠道 | 用途 | 链接 |
 |---|---|---|
 | GitHub Releases | 版本、SHA-256、更新说明、便携包 | [v0.1.0](https://github.com/yaoyao1102/sheetflow-local/releases/tag/v0.1.0) |
-| itch.io | 购买 Pro、下载构建 | [SheetFlow Local](https://flyversyao.itch.io/sheetflow-local)（上线后可见） |
+| itch.io | 购买 Pro、下载构建 | [SheetFlow Local](https://flyversyao.itch.io/sheetflow-local)（$29 早鸟） |
+| itch.io（SheetPrompt） | 购买 SheetPrompt Pro、下载构建 | [SheetPrompt Local](https://flyversyao.itch.io/sheetprompt-local)（$19 早鸟） |
 | 独立落地页 | 功能介绍、教程、FAQ | 暂无，以本 README 与 Release 为准 |
 
 发布包以 Release 页为准；下载后请核对 SHA-256。当前版本未做代码签名，Windows 可能提示“未知发布者”，请确认下载来源与校验值后再运行。
