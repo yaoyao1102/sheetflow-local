@@ -1,6 +1,13 @@
 # SheetFlow Local
 
+[![CI](https://github.com/yaoyao1102/sheetflow-local/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yaoyao1102/sheetflow-local/actions/workflows/ci.yml) [![Release v0.1.0](https://img.shields.io/badge/release-v0.1.0-2DD4BF)](https://github.com/yaoyao1102/sheetflow-local/releases/tag/v0.1.0) [![Windows x64](https://img.shields.io/badge/platform-Windows%20x64-0078D4)](#下载)
+
 **Windows 本地离线的 CSV/XLSX 批处理工具：把多张订单/结算表按表头对齐合并、按字段拆分，并按订单号等关键列做差异对账。文件不出本机。**
+
+<p align="center">
+  <img src="assets/itch/cover-sheetflow.png" width="49%" alt="SheetFlow Local：Merge · Split · Reconcile — local-first spreadsheet work">
+  <img src="assets/itch/cover-sheetprompt.png" width="49%" alt="SheetPrompt Local：batch-process rows with your LLM — new column out">
+</p>
 
 [下载 Lite](#下载) · [Pro 早鸟 29 美元](#免费与付费) · [使用说明](#快速开始)
 
