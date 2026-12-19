@@ -59,6 +59,7 @@ SheetPrompt.Cli.exe run --in orders.xlsx --out orders-ai.xlsx `
 - `issue --email a@b.com --order 12345 --out license.txt`：签发 Pro 许可证
 - 已生成并嵌入 SheetPrompt 公钥（私钥仅在本机 `%APPDATA%\SheetPrompt\`，不入库）。
 - itch 订单履约：当前为**按单人工签发**。买家购买后凭 itch.io 订单号联系卖家，由卖家核对订单与买家邮箱后再签发独立 Pro 许可证文件，并私下交付给买家；软件不会自动读取邮箱或支付信息，也不会自动发送许可证。
+- 买家侧的领取、应用内激活、CLI `--license` / 环境变量用法与常见问题，见 [购买与许可证交付](../../docs/购买与许可证交付.md)。
 
 ## 测试
 
