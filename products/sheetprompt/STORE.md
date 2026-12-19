@@ -2,6 +2,7 @@
 
 > 状态：已上线 https://flyversyao.itch.io/sheetprompt-local （项目 id 5668739，页面署名 yaoyao1102）；**定价（2026-12-19 已确认并生效）**：Lite 免费（每次 ≤50 行、并发 1），Pro $19 早鸟 → $29。
 > itch 当前 Pricing 为 Paid，最低价与建议价均为 **$19.00**（早鸟），发行状态 Released；当前页面介绍为精简中文说明，下面保留完整的备用英文/中文文案供后续更新。
+> 上架元数据（2026-12-19 晚补全并回读）：Pricing Paid / $19.00、封面已绑定；搜索标签 `csv, xlsx, excel, spreadsheet, ai, llm, openai, batch-processing, data-extraction, productivity`；**AI 生成披露选 Yes**（本工具会调用用户配置的模型生成新列内容，itch 公开页显示「AI Disclosure / AI Assisted」）；分类下拉仅提供 Games，保持 Games。
 
 ## 英文（itch.io 主文案）
 
