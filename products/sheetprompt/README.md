@@ -56,8 +56,9 @@ SheetPrompt.Cli.exe run --in orders.xlsx --out orders-ai.xlsx `
   `%APPDATA%\SheetPrompt\license.txt`（可用 `--license <文件>` 或环境变量 `SHEETPROMPT_LICENSE_FILE` 指定）。
 - 签发工具：`products/sheetprompt/tools/SheetPrompt.LicenseGen`
   - `init-keys`：生成新密钥对；私钥默认写到 `%APPDATA%\SheetPrompt\license-private-key.pem`（**请离线备份，勿提交/外传**），公钥嵌入 `PromptLicenseKeys.cs`
-  - `issue --email a@b.com --order 12345 --out license.txt`：签发 Pro 许可证
+- `issue --email a@b.com --order 12345 --out license.txt`：签发 Pro 许可证
 - 已生成并嵌入 SheetPrompt 公钥（私钥仅在本机 `%APPDATA%\SheetPrompt\`，不入库）。
+- itch 订单履约：当前为**按单人工签发**。买家购买后凭 itch.io 订单号联系卖家，由卖家核对订单与买家邮箱后再签发独立 Pro 许可证文件，并私下交付给买家；软件不会自动读取邮箱或支付信息，也不会自动发送许可证。
 
 ## 测试
 
