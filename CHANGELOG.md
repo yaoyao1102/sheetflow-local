@@ -37,6 +37,6 @@ Initial public release of two independent Windows desktop tools in one repositor
   - SheetFlow Local — early bird $29, regular $39 after the early-bird period (see the listing for current price).
   - SheetPrompt Local — early bird $19, regular $29 after the early-bird period (see the listing for current price).
 - **License delivery:** Pro licenses are currently issued manually per order. After purchase, contact the seller through the itch.io support/message channel with the order number; see [购买与许可证交付](docs/购买与许可证交付.md) for activation steps. Never share private keys or a delivered license file publicly.
-- **Documentation:** README aligned with delivered behavior; original cover and illustrative workflow artwork added under `assets/itch/`; buyer license-delivery guide added. EULA and privacy policy remain drafts pending final legal details.
+- **Documentation & repository:** README aligned with delivered behavior and routed bug/purchase/security questions to the right channels; original cover and illustrative workflow artwork added under `assets/itch/` with reproducible generator scripts; added the buyer license-delivery and activation guide, v0.1.0 release verification record, security policy (private reporting through itch.io support), and structured GitHub Bug report / Feature suggestion forms with synthetic-data safeguards. EULA and privacy policy remain drafts pending final legal details.
 
 [0.1.0]: https://github.com/yaoyao1102/sheetflow-local/releases/tag/v0.1.0
