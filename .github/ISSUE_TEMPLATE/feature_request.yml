@@ -1,0 +1,44 @@
+name: Feature suggestion
+description: Suggest a small, concrete improvement for an existing product or its documentation.
+title: "[Suggestion]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggestions are welcome, but this is a commercial closed-source product and there is no guarantee a suggestion will be implemented. Please describe the workflow and the smallest useful outcome. Do not include real customer data, licenses, keys or payment information.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - SheetFlow Local
+        - SheetPrompt Local
+        - Documentation or storefront
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or workflow
+      description: What are you trying to do, and where does the current version get in the way?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Smallest useful outcome
+      description: Describe the desired behavior with synthetic examples. Avoid promising scope or requesting unrelated large features.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current workaround or alternatives
+      description: Optional. Mention existing features, CLI flags, another tool, or a manual workflow.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data safety
+      options:
+        - label: I did not include credentials, license files, private keys, real customer data or payment information.
+          required: true

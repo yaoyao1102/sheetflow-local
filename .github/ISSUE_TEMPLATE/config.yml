@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: SheetFlow Local — purchase, license delivery or refund help
+    url: https://flyversyao.itch.io/sheetflow-local
+    about: For order or license-delivery questions, contact the seller through the itch.io product page support/message channel and include your order ID. Never post card details, passwords or verification codes.
+  - name: SheetPrompt Local — purchase, license delivery or refund help
+    url: https://flyversyao.itch.io/sheetprompt-local
+    about: For order or license-delivery questions, contact the seller through the itch.io product page support/message channel and include your order ID. Never post card details, passwords or verification codes.
+  - name: Report a security vulnerability privately
+    url: https://github.com/yaoyao1102/sheetflow-local/security/policy
+    about: Please do not open a public issue for security problems. Follow SECURITY.md and use the itch.io support channel with synthetic data only.

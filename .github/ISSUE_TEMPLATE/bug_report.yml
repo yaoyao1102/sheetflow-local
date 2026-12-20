@@ -1,0 +1,68 @@
+name: Bug report
+description: Report a reproducible software or documentation bug using synthetic data only.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the tools. This is a commercial, closed-source project; please do not post license files, private keys, API keys, passwords or real customer/order data.
+        For payment, refund, download or license-delivery issues, use the itch.io product page support/message channel instead of a public issue.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - SheetFlow Local
+        - SheetPrompt Local
+        - Packaging / release archive
+        - Documentation or storefront
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and package
+      description: For example 0.1.0 portable win-x64 from GitHub Releases or itch.io.
+      placeholder: 0.1.0 portable win-x64
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows version and environment
+      placeholder: Windows 11 x64, GUI or CLI, locale, relevant settings
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use a minimal synthetic CSV/XLSX or fake endpoint. Do not attach real business data.
+      placeholder: |
+        1. Prepare a synthetic file with...
+        2. Run...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior and sanitized logs
+      description: Remove file paths, names, customer data, endpoints/keys if sensitive. Screenshots are optional; redact personal information.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data safety checklist
+      options:
+        - label: I used synthetic data only and removed credentials, license files, private keys and real customer/order information.
+          required: true
+        - label: I understand this is a public issue and support is best effort; purchase/license-delivery matters should go through itch.io support instead.
+          required: true
