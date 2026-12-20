@@ -148,9 +148,9 @@ SheetFlow.Cli.exe split --in orders-2027.xlsx --out .\out\by-shop --rule shop-sp
 
 ## 反馈
 
-- Bug/功能建议：[GitHub Issues](https://github.com/yaoyao1102/sheetflow-local/issues)；请用合成数据，勿贴真实客户信息、密钥或完整文件。
+- Bug/功能建议：通过 [GitHub Issues](https://github.com/yaoyao1102/sheetflow-local/issues) 的结构化 **Bug report / Feature suggestion** 表单提交；请只用合成数据与脱敏日志，勿贴真实客户信息、密钥、许可证或完整业务文件。购买、退款、下载、许可证领取等问题请不要开公开 Issue，直接走下方 itch.io 支持渠道。
 - 安全问题：不要公开提 Issue；请通过 itch.io 项目页的支持/私信渠道联系，说明影响范围和复现条件；详见 [SECURITY.md](SECURITY.md)。请只使用合成数据，不要发送真实客户文件、密码、API 密钥或未脱敏许可证。
-- 购买/退款/下载问题：优先通过 itch.io 订单页或支持渠道处理，并附订单号。
+- 购买/退款/下载/许可证领取问题：通过对应 itch.io 商品页的支持/私信渠道联系卖家，附上订单号与收据买家邮箱；不要发送卡号、PayPal 密码或验证码。流程详见 [购买与许可证交付](docs/购买与许可证交付.md)。
 
 ## 许可证
 
